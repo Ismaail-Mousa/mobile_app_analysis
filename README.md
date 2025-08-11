@@ -12,3 +12,4 @@ This project analyzes iOS and Android app store datasets to identify trends that
 
 This is an extension of Dataquest's "Guided Project: Profitable App Profiles for the App Store
 and Google Play Markets" to numpy, pandas, and greater optimization.
+See https://www.kaggle.com/datasets/lava18/google-play-store-apps/discussion/66015
